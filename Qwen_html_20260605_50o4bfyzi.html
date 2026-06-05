@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriPride: Strategic AI Blueprint | Limuru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'], serif: ['Playfair Display', 'serif'] },
+                    colors: {
+                        limuru: { green: '#2D5A27', mist: '#E8F0E9', soil: '#8B4513', clay: '#C06C44' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .snap-container { scroll-snap-type: y mandatory; overflow-y: scroll; height: 100vh; }
+        .snap-section { scroll-snap-align: start; min-height: 100vh; }
+        .glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.3); }
+        .fade-in { animation: fadeIn 1s ease-out forwards; opacity: 0; transform: translateY(20px); }
+        @keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-limuru-mist text-gray-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 glass px-6 py-4 flex justify-between items-center shadow-sm">
+        <div class="font-serif text-2xl font-bold text-limuru-green">AgriPride AI</div>
+        <div class="hidden md:flex space-x-6 text-sm font-semibold text-gray-600">
+            <a href="#diagnostic" class="hover:text-limuru-green transition">Diagnostic</a>
+            <a href="#redesign" class="hover:text-limuru-green transition">Redesign</a>
+            <a href="#impact" class="hover:text-limuru-green transition">Impact</a>
+            <a href="#reflection" class="hover:text-limuru-green transition">Reflection</a>
+        </div>
+    </nav>
+
+    <div class="snap-container">
+        <!-- Slide 1: Hero -->
+        <section class="snap-section flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-limuru-mist to-white">
+            <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+            <div class="text-center max-w-4xl px-6 fade-in" style="animation-delay: 0.2s;">
+                <span class="inline-block py-1 px-3 rounded-full bg-limuru-green/10 text-limuru-green text-xs font-bold tracking-widest mb-4">STRATEGIC AI BLUEPRINT</span>
+                <h1 class="font-serif text-5xl md:text-7xl font-bold text-limuru-green mb-6 leading-tight">
+                    Rooted in Limuru.<br>Powered by AI.
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                    Empowering smallholder farmers in Kenya’s highlands with context-aware, ethical, and fluent artificial intelligence. Moving from "Silicon Valley solutions" to <span class="text-limuru-clay font-semibold">Limuru-led innovation</span>.
+                </p>
+                <a href="#diagnostic" class="inline-block bg-limuru-green text-white px-8 py-4 rounded-full font-semibold hover:bg-limuru-green/90 transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                    Explore the Blueprint ↓
+                </a>
+            </div>
+        </section>
+
+        <!-- Slide 2: Diagnostic Report -->
+        <section id="diagnostic" class="snap-section flex items-center justify-center bg-white px-6 py-20">
+            <div class="max-w-6xl w-full">
+                <h2 class="font-serif text-4xl font-bold text-limuru-green mb-2">Section 1: The Diagnostic</h2>
+                <p class="text-gray-500 mb-10">Critical gaps in the current AI implementation ignoring Limuru's unique microclimate.</p>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- Card 1 -->
+                    <div class="p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition bg-red-50/50">
+                        <div class="text-limuru-clay font-bold text-sm mb-2">PROMPTING GAP (AIM + MAP)</div>
+                        <h3 class="font-bold text-xl mb-2">Context-Blind Recommendations</h3>
+                        <p class="text-gray-600 text-sm">Generic prompts like "plant maize in March" ignore Limuru's cool, misty climate (ideal for potatoes/tea) and acidic red volcanic soil prone to phosphorus fixation.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition bg-orange-50/50">
+                        <div class="text-limuru-clay font-bold text-sm mb-2">FLUENCY GAP (4D Framework)</div>
+                        <h3 class="font-bold text-xl mb-2">Data Heavy, Action Light</h3>
+                        <p class="text-gray-600 text-sm">Showing "pH 4.5" instead of actionable advice: "Your soil is too acidic for potatoes; apply 200kg of agricultural lime per acre."</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition bg-blue-50/50">
+                        <div class="text-limuru-clay font-bold text-sm mb-2">ETHICS GAP (TRACK + OASIS)</div>
+                        <h3 class="font-bold text-xl mb-2">Data Sovereignty & Consent</h3>
+                        <p class="text-gray-600 text-sm">Collecting GPS/yield data without explicit consent, risking manipulation of land prices and violating the Kenyan Data Protection Act 2019.</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="p-6 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition bg-purple-50/50">
+                        <div class="text-limuru-clay font-bold text-sm mb-2">AGENTS GAP (RANK + TRAIL)</div>
+                        <h3 class="font-bold text-xl mb-2">Autonomous Overreach</h3>
+                        <p class="text-gray-600 text-sm">AI triggering automated pesticide purchases for Late Blight without human agronomist verification of ground-level "mist levels".</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Redesigned System -->
+        <section id="redesign" class="snap-section flex items-center justify-center bg-limuru-green text-white px-6 py-20">
+            <div class="max-w-6xl w-full">
+                <h2 class="font-serif text-4xl font-bold mb-2">Section 2: The Redesign</h2>
+                <p class="text-limuru-mist/80 mb-10">Tailored frameworks for human-centric, ethical, and effective AI.</p>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="glass text-gray-800 p-6 rounded-2xl">
+                        <h3 class="font-bold text-lg mb-3 text-limuru-green">🎯 AIM + MAP Prompting</h3>
+                        <p class="text-sm mb-3"><strong>Intent:</strong> Optimize potato yields in red volcanic soil.</p>
+                        <p class="text-sm mb-3"><strong>Manner:</strong> Clear, actionable Gikuyu or Swahili.</p>
+                        <p class="text-sm"><strong>Process:</strong> Analyze pH → Calculate lime → Recommend TSP/SSP → Align with misty season.</p>
+                    </div>
+                    <div class="glass text-gray-800 p-6 rounded-2xl">
+                        <h3 class="font-bold text-lg mb-3 text-limuru-green">💬 4D Fluency</h3>
+                        <p class="text-sm mb-3"><strong>Description:</strong> Visual "Soil Health Meter" (Red Zone: "Apply Lime").</p>
+                        <p class="text-sm mb-3"><strong>Discernment:</strong> "Have you noticed yellowing on potato leaves?"</p>
+                        <p class="text-sm"><strong>Diligence:</strong> Verification step before top-dress fertilizer.</p>
+                    </div>
+                    <div class="glass text-gray-800 p-6 rounded-2xl">
+                        <h3 class="font-bold text-lg mb-3 text-limuru-green">🛡️ TRACK + OASIS Ethics</h3>
+                        <p class="text-sm mb-3"><strong>Consent:</strong> Simple USSD: "Allow sharing farm health data to help neighbors fight blight?"</p>
+                        <p class="text-sm"><strong>Sovereignty:</strong> Data stays on Kenyan servers. Farmers own their data via "My Farm Data" USSD menu.</p>
+                    </div>
+                </div>
+                <div class="mt-8 glass text-gray-800 p-6 rounded-2xl md:w-2/3 mx-auto">
+                    <h3 class="font-bold text-lg mb-3 text-limuru-green">🤝 RANK + TRAIL Handoff</h3>
+                    <p class="text-sm"><strong>AI Agent:</strong> Flags Late Blight risk based on humidity. <br><strong>Human Handoff:</strong> Local agronomist verifies via photo/visit before any fungicide purchase is authorized. <em>AI cannot authorize chemical purchases alone.</em></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Impact Projection -->
+        <section id="impact" class="snap-section flex items-center justify-center bg-stone-50 px-6 py-20">
+            <div class="max-w-6xl w-full text-center">
+                <h2 class="font-serif text-4xl font-bold text-limuru-green mb-2">Section 3: HORIZON Impact Scan</h2>
+                <p class="text-gray-500 mb-12">The 5-Year Ripple Effect</p>
+                
+                <div class="grid md:grid-cols-3 gap-8 text-left">
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-limuru-green">
+                        <div class="text-4xl mb-4">👨‍🌾</div>
+                        <h3 class="font-bold text-xl mb-3">Direct Users</h3>
+                        <p class="text-3xl font-bold text-limuru-clay mb-2">30% Yield Increase</p>
+                        <p class="text-gray-600 text-sm">Effective soil acidity management and precision blight control. USSD-based AI bridges the digital divide for older farmers.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-limuru-clay">
+                        <div class="text-4xl mb-4">🏘️</div>
+                        <h3 class="font-bold text-xl mb-3">Surrounding Communities</h3>
+                        <p class="text-3xl font-bold text-limuru-clay mb-2">Stable Supply & Wealth</p>
+                        <p class="text-gray-600 text-sm">High-quality "Limuru Potatoes" and sukuma wiki lower Nairobi market prices and fund local schools and infrastructure.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-limuru-green">
+                        <div class="text-4xl mb-4">🌱</div>
+                        <h3 class="font-bold text-xl mb-3">Non-Human Stakeholders</h3>
+                        <p class="text-3xl font-bold text-limuru-clay mb-2">Ecosystem Preservation</p>
+                        <p class="text-gray-600 text-sm">Reduced chemical runoff into the local water table and healthier soils preserve the biodiversity of the Limuru highlands.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Reflection -->
+        <section id="reflection" class="snap-section flex items-center justify-center bg-limuru-green text-white px-6">
+            <div class="max-w-4xl text-center">
+                <div class="text-6xl text-limuru-clay mb-6">“</div>
+                <h2 class="font-serif text-3xl md:text-5xl font-bold leading-tight mb-8">
+                    AI in Africa cannot be "one size fits all." By grounding AI in local soil—literally—we move from Silicon Valley solutions to <span class="text-limuru-clay italic">Limuru-led innovation.</span>
+                </h2>
+                <p class="text-limuru-mist/80 text-lg mb-8">
+                    Ethics isn’t just a checkbox; it’s the foundation of trust in a community that has historically been "researched" without seeing the benefits.
+                </p>
+                <div class="inline-block border border-white/30 rounded-full px-6 py-3 text-sm font-semibold tracking-wider">
+                    AGRIPRIDE CAPSTONE PROJECT
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
